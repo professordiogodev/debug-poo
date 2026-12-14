@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banco", "Banco\Banco.csproj", "{016CEC11-0D42-4ECD-AC39-C062EDF8C035}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banco.Tests", "Banco.Tests\Banco.Tests.csproj", "{17CB21DB-1D96-427D-808F-75F58CDB47F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{016CEC11-0D42-4ECD-AC39-C062EDF8C035}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{016CEC11-0D42-4ECD-AC39-C062EDF8C035}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{016CEC11-0D42-4ECD-AC39-C062EDF8C035}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{016CEC11-0D42-4ECD-AC39-C062EDF8C035}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17CB21DB-1D96-427D-808F-75F58CDB47F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17CB21DB-1D96-427D-808F-75F58CDB47F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17CB21DB-1D96-427D-808F-75F58CDB47F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17CB21DB-1D96-427D-808F-75F58CDB47F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

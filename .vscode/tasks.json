@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-csharp",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/csharp/Banco/Banco.csproj"],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

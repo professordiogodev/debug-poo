@@ -1,0 +1,21 @@
+{
+  // Debugger
+  "debug.inlineValues": "on",
+  "editor.codeLens": true, // mostra "Run | Debug" por cima do main e dos testes
+
+  // Testes (painel Testing, ícone do tubo de ensaio)
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": ["python"],
+  "dotnet.defaultSolution": "csharp/Banco.sln",
+  "java.configuration.updateBuildConfiguration": "automatic",
+
+  // Esconde ficheiros gerados pelas builds
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/bin": true,
+    "**/obj": true,
+    "java/target": true
+  }
+}

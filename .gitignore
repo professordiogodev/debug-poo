@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Java
+java/target/
+
+# C#
+bin/
+obj/
+TestResults/
+
+# Sistema
+.DS_Store

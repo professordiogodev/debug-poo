@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: ContaBancaria",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/python/main.py",
+      "cwd": "${workspaceFolder}/python",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Java: ContaBancaria",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "banco.Main",
+      "projectName": "conta-bancaria"
+    },
+    {
+      "name": "C#: ContaBancaria",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-csharp",
+      "program": "${workspaceFolder}/csharp/Banco/bin/Debug/net9.0/Banco.dll",
+      "cwd": "${workspaceFolder}/csharp/Banco",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
